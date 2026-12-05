@@ -1,0 +1,1554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>2026 QRM Holiday Party — Wine Guide (v4)</title>
+<style>
+:root {
+  --bg-forest: #081c14;
+  --bg-pine: #0e2d20;
+  --card-bg: rgba(13, 38, 27, 0.90);
+  --card-border: rgba(212, 175, 55, 0.32);
+  --gold: #e6c25b;
+  --gold-soft: #f5df96;
+  --crimson: #b91c1c;
+  --crimson-badge: rgba(185, 28, 28, 0.35);
+  --white-badge: rgba(234, 179, 8, 0.22);
+  --text-main: #f8faf8;
+  --text-muted: #c6d8ce;
+  --chip-bg: rgba(255, 255, 255, 0.08);
+  --chip-active: #b91c1c;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--text-main);
+  background-color: var(--bg-forest);
+  background-image:
+    radial-gradient(circle at 20% 10%, rgba(22, 68, 48, 0.78) 0%, transparent 55%),
+    radial-gradient(circle at 85% 40%, rgba(18, 56, 40, 0.75) 0%, transparent 60%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke='%23e6c25b' stroke-opacity='0.34' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'%3E%3C!-- Bordeaux Bottle --%3E%3Cpath d='M36 12h12v22c0 6 9 10 9 19v58a6 6 0 0 1-6 6H33a6 6 0 0 1-6-6V53c0-9 9-13 9-19V12z'/%3E%3Crect x='34' y='62' width='16' height='28' rx='1.5' fill='%23e6c25b' fill-opacity='0.08'/%3E%3Cline x1='36' y1='19' x2='48' y2='19'/%3E%3C!-- Wine Glass --%3E%3Cpath d='M88 32h28l-3 22c-1.5 11-8 16-11 16s-9.5-5-11-16l-3-22z'/%3E%3Cpath d='M90 46h24' stroke-opacity='0.24'/%3E%3Cline x1='102' y1='70' x2='102' y2='102'/%3E%3Cline x1='90' y1='102' x2='114' y2='102'/%3E%3C!-- Burgundy Bottle --%3E%3Cpath d='M160 104h12v19c0 10 14 17 14 32v50a6 6 0 0 1-6 6h-28a6 6 0 0 1-6-6v-50c0-15 14-22 14-32v-19z'/%3E%3Crect x='157' y='162' width='18' height='26' rx='1.5' fill='%23e6c25b' fill-opacity='0.08'/%3E%3C!-- Pine Sprig & Holly --%3E%3Cpath d='M18 172c18-13 36-18 56-15M30 165l-8-13M43 160l-6-14M56 158l-4-13M34 168l8 12M48 163l8 12' stroke='%2334d399' stroke-opacity='0.36'/%3E%3Ccircle cx='78' cy='150' r='3.6' fill='%23ef4444' fill-opacity='0.52' stroke='none'/%3E%3Ccircle cx='85' cy='157' r='3.6' fill='%23ef4444' fill-opacity='0.52' stroke='none'/%3E%3Ccircle cx='76' cy='160' r='3.6' fill='%23ef4444' fill-opacity='0.52' stroke='none'/%3E%3C!-- Holiday Stars --%3E%3Cpath d='M162 28l3.5 8.5 8.5 3.5-8.5 3.5-3.5 8.5-3.5-8.5-8.5-3.5 8.5-3.5z' fill='%23f5df96' fill-opacity='0.38' stroke='none'/%3E%3Cpath d='M114 130l2.8 6.8 6.8 2.8-6.8 2.8-2.8 6.8-2.8-6.8-6.8-2.8 6.8-2.8z' fill='%23f5df96' fill-opacity='0.38' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: auto, auto, 280px 280px;
+  line-height: 1.45;
+  padding-bottom: 48px;
+}
+
+.hero {
+  text-align: center;
+  padding: 24px 16px 18px;
+  background: linear-gradient(180deg, rgba(5, 16, 11, 0.94) 0%, rgba(10, 31, 22, 0.85) 100%);
+  border-bottom: 1px solid var(--card-border);
+}
+
+.wreath-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: rgba(185, 28, 28, 0.24);
+  border: 1px solid rgba(230, 194, 91, 0.45);
+  color: var(--gold-soft);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+h1 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 27px;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 0.3px;
+}
+
+.hero-sub {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.nav-wrap {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(7, 22, 16, 0.96);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--card-border);
+  padding: 10px 12px;
+}
+
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.tab-btn {
+  appearance: none;
+  border: 1px solid rgba(230, 194, 91, 0.28);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-main);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 10px 4px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.18s ease;
+  line-height: 1.2;
+}
+
+.tab-btn.active {
+  background: linear-gradient(135deg, #b91c1c, #881313);
+  border-color: var(--gold);
+  color: #fff;
+  box-shadow: 0 3px 12px rgba(185, 28, 28, 0.4);
+}
+
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 14px 14px 24px;
+}
+
+.view-section {
+  display: none;
+}
+
+.view-section.active {
+  display: block;
+}
+
+.controls {
+  margin-bottom: 14px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--card-border);
+  background: rgba(6, 18, 13, 0.92);
+  color: #fff;
+  font-size: 15px;
+  margin-bottom: 10px;
+  outline: none;
+}
+
+.search-input::placeholder {
+  color: #8ea89b;
+}
+
+.search-input:focus {
+  border-color: var(--gold);
+}
+
+.chip-row {
+  display: flex;
+  gap: 7px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  scrollbar-width: none;
+}
+
+.chip-row::-webkit-scrollbar {
+  display: none;
+}
+
+.chip {
+  flex: 0 0 auto;
+  border: 1px solid rgba(230, 194, 91, 0.25);
+  background: var(--chip-bg);
+  color: var(--text-main);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 7px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.chip.active {
+  background: var(--gold);
+  color: #091d14;
+  border-color: var(--gold);
+}
+
+.status-bar {
+  font-size: 12px;
+  color: var(--gold-soft);
+  margin: 8px 2px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.wine-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 11px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.vintner-name {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  color: var(--gold);
+  margin-bottom: 2px;
+}
+
+.wine-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0;
+}
+
+.score-pill {
+  flex: 0 0 auto;
+  min-width: 46px;
+  text-align: center;
+  padding: 5px 8px;
+  border-radius: 10px;
+  font-weight: 800;
+  font-size: 14px;
+  background: rgba(230, 194, 91, 0.16);
+  border: 1px solid rgba(230, 194, 91, 0.5);
+  color: var(--gold-soft);
+}
+
+.score-pill.perfect {
+  background: linear-gradient(135deg, #d4af37, #f5df96);
+  color: #081c14;
+  border-color: #fff2c2;
+}
+
+.card-meta {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 6px;
+}
+
+.wine-desc-text {
+  font-size: 13.5px;
+  color: #e4efe9;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed rgba(230, 194, 91, 0.24);
+  line-height: 1.5;
+}
+
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 6px;
+}
+
+.badge-red {
+  background: var(--crimson-badge);
+  border: 1px solid rgba(248, 113, 113, 0.45);
+  color: #fecaca;
+}
+
+.badge-white {
+  background: var(--white-badge);
+  border: 1px solid rgba(250, 204, 21, 0.45);
+  color: #fef08a;
+}
+
+.badge-bar {
+  background: rgba(16, 185, 129, 0.18);
+  border: 1px solid rgba(52, 211, 153, 0.4);
+  color: #a7f3d0;
+}
+
+/* By Bar Styles */
+.bar-section {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+  padding: 15px;
+  margin-bottom: 16px;
+}
+
+.bar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(230, 194, 91, 0.25);
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+}
+
+.bar-title {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 21px;
+  color: var(--gold);
+}
+
+.bar-count {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.color-subhead {
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.9px;
+  margin: 12px 0 8px;
+  padding: 5px 10px;
+  border-radius: 7px;
+  display: inline-block;
+}
+
+.color-subhead.red {
+  background: rgba(185, 28, 28, 0.35);
+  color: #fecaca;
+  border: 1px solid rgba(248, 113, 113, 0.4);
+}
+
+.color-subhead.white {
+  background: rgba(234, 179, 8, 0.24);
+  color: #fef08a;
+  border: 1px solid rgba(250, 204, 21, 0.45);
+}
+
+.bar-wine-item {
+  padding: 9px 10px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  margin-bottom: 7px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.bar-wine-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.bar-wine-sub {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+/* Flights Styles */
+.flight-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 18px;
+}
+
+.flight-title {
+  margin: 0 0 6px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  color: var(--gold);
+  line-height: 1.3;
+}
+
+.flight-sub {
+  margin: 0 0 14px;
+  font-size: 13.5px;
+  color: var(--text-muted);
+}
+
+.pour-card {
+  background: rgba(6, 20, 14, 0.85);
+  border: 1px solid rgba(230, 194, 91, 0.22);
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+.pour-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.pour-num {
+  flex: 0 0 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #b91c1c;
+  border: 1px solid var(--gold);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+}
+
+.pour-wine {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.pour-meta {
+  font-size: 12px;
+  color: var(--gold-soft);
+  margin-top: 2px;
+}
+
+.what-it-tests {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed rgba(230, 194, 91, 0.22);
+  font-size: 13px;
+  color: #e4efe9;
+}
+
+.what-it-tests strong {
+  color: var(--gold);
+}
+
+.results-guide {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(185, 28, 28, 0.18);
+  border: 1px solid rgba(230, 194, 91, 0.35);
+}
+
+.results-guide h4 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.results-guide ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+  color: var(--text-main);
+}
+
+.results-guide li {
+  margin-bottom: 6px;
+}
+
+footer {
+  text-align: center;
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 24px;
+  padding: 0 16px;
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wreath-badge">✦ Holiday Tasting &amp; Cellar Selection ✦</div>
+  <h1>2026 QRM Holiday Party</h1>
+  <p class="hero-sub">28 Curated Bottles • 3 Bar Stations • 6 Guided Tasting Flights</p>
+</header>
+
+<nav class="nav-wrap" aria-label="Primary Views">
+  <div class="tabs">
+    <button class="tab-btn active" data-tab="all-wines">All Wines (A–Z)</button>
+    <button class="tab-btn" data-tab="by-bar">By Bar</button>
+    <button class="tab-btn" data-tab="flights">Tasting Flights</button>
+    <button class="tab-btn" data-tab="descriptions">Descriptions</button>
+    <button class="tab-btn" data-tab="expanded-description">Expanded Description</button>
+  </div>
+</nav>
+
+<main class="container">
+  <!-- VIEW 1: ALL WINES (A-Z BY VINTNER) -->
+  <section id="all-wines" class="view-section active">
+    <div class="controls">
+      <input type="search" id="searchInput" class="search-input" placeholder="Search vintner, wine, grape, region, or bar..." aria-label="Search wines">
+      <div class="chip-row" id="filterChips">
+        <button class="chip active" data-filter="all">All (28)</button>
+        <button class="chip" data-filter="Red">Red (21)</button>
+        <button class="chip" data-filter="White">White (7)</button>
+        <button class="chip" data-filter="100">100-Pt Icons (5)</button>
+        <button class="chip" data-filter="Hemmingway">Hemmingway (11)</button>
+        <button class="chip" data-filter="Foyer-North">Foyer-North (9)</button>
+        <button class="chip" data-filter="Sinclair - Dance">Sinclair - Dance (8)</button>
+      </div>
+    </div>
+    <div class="status-bar">
+      <span>Sorted alphabetically by <strong>Vintner (A–Z)</strong></span>
+      <span id="resultCount">Showing 28 bottles</span>
+    </div>
+    <div id="allWinesList"></div>
+  </section>
+
+  <!-- VIEW 2: BY BAR -->
+  <section id="by-bar" class="view-section">
+    <div id="byBarContainer"></div>
+  </section>
+
+  <!-- VIEW 3: TASTING FLIGHTS -->
+  <section id="flights" class="view-section">
+    <div id="flightsContainer"></div>
+  </section>
+
+  <!-- VIEW 4: WINE DESCRIPTIONS -->
+  <section id="descriptions" class="view-section">
+    <div class="controls">
+      <input type="search" id="descSearchInput" class="search-input" placeholder="Search tasting notes, flavors, vintner, or region..." aria-label="Search wine descriptions">
+    </div>
+    <div class="status-bar">
+      <span>Tasting notes &amp; cellar profiles <strong>(A–Z by Vintner)</strong></span>
+      <span id="descCount">Showing 28 descriptions</span>
+    </div>
+    <div id="descriptionsContainer"></div>
+  </section>
+
+  <!-- VIEW 5: EXPANDED DESCRIPTION -->
+  <section id="expanded-description" class="view-section">
+    <div class="controls">
+      <input type="search" id="expandedDescSearchInput" class="search-input" placeholder="Search the expanded wine profiles..." aria-label="Search expanded wine descriptions">
+    </div>
+    <div class="status-bar">
+      <span>Expanded cellar profiles <strong>(A–Z by Vintner)</strong></span>
+      <span id="expandedDescCount">Showing 28 profiles</span>
+    </div>
+    <div id="expandedDescriptionsContainer"></div>
+  </section>
+</main>
+
+<footer>
+  2026 QRM Holiday Party • Cheers to the Season
+</footer>
+
+<script>
+const WINES = [
+  {
+    "id": 4,
+    "vintner": "Castello di Ama",
+    "wine": "Vigneto La Casuccia Chianti Classico",
+    "year": 2018,
+    "score": 97,
+    "color": "Red",
+    "varietal": "Sangiovese / Merlot",
+    "region": "Chianti Classico, Tuscany, Italy",
+    "bar": "Hemmingway",
+    "barDetail": "Hemmingway-West",
+    "description": "High-elevation Sangiovese blended with Merlot offering bright acidity and savory tobacco notes."
+  },
+  {
+    "id": 28,
+    "vintner": "Catena Zapata",
+    "wine": "White Stones Adrianna Vineyard Chardonnay",
+    "year": 2023,
+    "score": 100,
+    "color": "White",
+    "varietal": "Chardonnay",
+    "region": "Gualtallary, Mendoza, Argentina",
+    "bar": "Sinclair - Dance",
+    "barDetail": "Sinclair - Dance Floor - East",
+    "description": "Grown at high-altitude (5,000 ft) on Mendoza limestone soils, delivering bright citrus, white flowers, and flinty minerality without heavy oak."
+  },
+  {
+    "id": 9,
+    "vintner": "Château Fuissé",
+    "wine": "Tête de Cuvée Chardonnay",
+    "year": 2023,
+    "score": 91,
+    "color": "White",
+    "varietal": "Chardonnay",
+    "region": "Pouilly-Fuissé, Mâcon, Burgundy, France",
+    "bar": "Hemmingway",
+    "barDetail": "Hemmingway-West",
+    "description": "Southern Burgundian Chardonnay showcasing ripe orchard fruit, white peach, and subtle lees richness balanced by limestone tension."
+  },
+  {
+    "id": 6,
+    "vintner": "Château Latour",
+    "wine": "Le Grand Vin",
+    "year": 2015,
+    "score": 98,
+    "color": "Red",
+    "varietal": "Bordeaux Blend",
+    "region": "Pauillac, Bordeaux, France",
+    "bar": "Hemmingway",
+    "barDetail": "Hemmingway-West",
+    "description": "The pinnacle of Left Bank precision, architectural tannin, and savory mineral depth."
+  },
+  {
+    "id": 5,
+    "vintner": "Château Lynch-Bages",
+    "wine": "Pauillac",
+    "year": 2020,
+    "score": 99,
+    "color": "Red",
+    "varietal": "Bordeaux Blend",
+    "region": "Pauillac, Bordeaux, France",
+    "bar": "Hemmingway",
+    "barDetail": "Hemmingway-West",
+    "description": "Classic Pauillac graphite, cedar, and cassis from a benchmark modern vintage."
+  },
+  {
+    "id": 24,
+    "vintner": "Château Palmer",
+    "wine": "Margaux (3rd Growth)",
+    "year": 2021,
+    "score": 97,
+    "color": "Red",
+    "varietal": "Bordeaux Blend",
+    "region": "Margaux, Bordeaux, France",
+    "bar": "Sinclair - Dance",
+    "barDetail": "Sinclair - Dance Floor - East",
+    "description": "Merlot-driven Margaux perfume, violet aromatics, and silky finesse."
+  },
+  {
+    "id": 18,
+    "vintner": "Château Pontet-Canet",
+    "wine": "Pauillac",
+    "year": 2016,
+    "score": 100,
+    "color": "Red",
+    "varietal": "Bordeaux Blend",
+    "region": "Pauillac, Médoc, Bordeaux, France",
+    "bar": "Foyer-North",
+    "barDetail": "Foyer-North",
+    "description": "A benchmark, biodynamic Pauillac powerhouse packed with pure dark fruit, cassis, graphite, violets, and monumental structure."
+  },
+  {
+    "id": 3,
+    "vintner": "Cliff Lede",
+    "wine": "Poetry Cabernet",
+    "year": 2012,
+    "score": 98,
+    "color": "Red",
+    "varietal": "Cabernet Sauvignon",
+    "region": "Stags Leap District, Napa Valley, USA",
+    "bar": "Hemmingway",
+    "barDetail": "Hemmingway-West",
+    "description": "A mature, 14-year-old steep-hillside Stags Leap flagship resting squarely in its prime drinking sweet spot."
+  },
+  {
+    "id": 22,
+    "vintner": "Cliff Lede",
+    "wine": "Dancing Heart Cabernet",
+    "year": 2017,
+    "score": 96,
+    "color": "Red",
+    "varietal": "Cabernet Sauvignon",
+    "region": "Stags Leap District, Napa Valley, USA",
+    "bar": "Sinclair - Dance",
+    "barDetail": "Sinclair - Dance Floor - East",
+    "description": "Embodies Stags Leap’s signature “iron fist in a velvet glove” balance of floral aromatics and dark cassis."
+  },
+  {
+    "id": 21,
+    "vintner": "Duckhorn",
+    "wine": "Three Palms Vineyard Merlot",
+    "year": 2018,
+    "score": 94,
+    "color": "Red",
+    "varietal": "Merlot",
+    "region": "Calistoga, Napa Valley, USA",
+    "bar": "Sinclair - Dance",
+    "barDetail": "Sinclair - Dance Floor - East",
+    "description": "A plush, savory Merlot-dominant benchmark grown in warm, rocky Calistoga soils."
+  },
+  {
+    "id": 13,
+    "vintner": "Duckhorn",
+    "wine": "The Discussion",
+    "year": 2019,
+    "score": 96,
+    "color": "Red",
+    "varietal": "Bordeaux Blend",
+    "region": "Napa Valley, USA",
+    "bar": "Foyer-North",
+    "barDetail": "Foyer-North",
+    "description": "A multi-estate Cabernet-Merlot blend showcasing seamless, velvety valley-floor polish."
+  },
+  {
+    "id": 1,
+    "vintner": "Dunn Vineyards",
+    "wine": "Howell Mountain Cabernet",
+    "year": 1998,
+    "score": 95,
+    "color": "Red",
+    "varietal": "Cabernet Sauvignon",
+    "region": "Howell Mountain, Napa Valley, USA",
+    "bar": "Hemmingway",
+    "barDetail": "Hemmingway-West",
+    "description": "A 28-year-old Napa mountain legend that drinks remarkably like aged Left Bank Bordeaux."
+  },
+  {
+    "id": 12,
+    "vintner": "Dunn Vineyards",
+    "wine": "Howell Mountain Cabernet",
+    "year": 2016,
+    "score": 99,
+    "color": "Red",
+    "varietal": "Cabernet Sauvignon",
+    "region": "Howell Mountain, Napa Valley, USA",
+    "bar": "Foyer-North",
+    "barDetail": "Foyer-North",
+    "description": "High-elevation Napa Cabernet defined by firm mountain grip, classic restraint, and massive aging structure."
+  },
+  {
+    "id": 16,
+    "vintner": "Fontodi",
+    "wine": "Flaccianello della Pieve",
+    "year": 2006,
+    "score": 99,
+    "color": "Red",
+    "varietal": "Sangiovese",
+    "region": "Colli della Toscana Centrale, Tuscany, Italy",
+    "bar": "Foyer-North",
+    "barDetail": "Foyer-North",
+    "description": "A monumental, 20-year-old 100% Sangiovese Super Tuscan in its prime sweet spot."
+  },
+  {
+    "id": 20,
+    "vintner": "Hyde de Villaine (HdV)",
+    "wine": "Hyde Vineyard Chardonnay",
+    "year": 2023,
+    "score": 99,
+    "color": "White",
+    "varietal": "Chardonnay",
+    "region": "Los Carneros, Napa/Sonoma, USA",
+    "bar": "Foyer-North",
+    "barDetail": "Foyer-North",
+    "description": "Co-founded by Aubert de Villaine of DRC, bridging Burgundian restraint and crispness with creamy texture, lemon curd, white peach, and subtle hazelnut."
+  },
+  {
+    "id": 26,
+    "vintner": "La Rioja Alta",
+    "wine": "Gran Reserva 904",
+    "year": 2016,
+    "score": 100,
+    "color": "Red",
+    "varietal": "Tempranillo",
+    "region": "Rioja Alta, Spain",
+    "bar": "Sinclair - Dance",
+    "barDetail": "Sinclair - Dance Floor - East",
+    "description": "Mature, savory traditional American-oak-aged Tempranillo layered with dried cherry, sweet leather, tobacco, dried fig, dill, and warm baking spices."
+  },
+  {
+    "id": 11,
+    "vintner": "Louis Jadot",
+    "wine": "Chablis Grand Cru Les Clos Chardonnay",
+    "year": 2022,
+    "score": 98,
+    "color": "White",
+    "varietal": "Chardonnay",
+    "region": "Chablis, Burgundy, France",
+    "bar": "Hemmingway",
+    "barDetail": "Hemmingway-West",
+    "description": "Pure, razor-sharp Kimmeridgian limestone minerality, oyster shell salinity, and brisk acidity."
+  },
+  {
+    "id": 25,
+    "vintner": "Louis Jadot",
+    "wine": "Échézeaux Grand Cru",
+    "year": 2022,
+    "score": 96,
+    "color": "Red",
+    "varietal": "Pinot Noir",
+    "region": "Côte de Nuits, Burgundy, France",
+    "bar": "Sinclair - Dance",
+    "barDetail": "Sinclair - Dance Floor - East",
+    "description": "Grand Cru Pinot Noir elegance featuring vibrant red berries, forest floor, and silky spice."
+  },
+  {
+    "id": 14,
+    "vintner": "M. & C. Lapierre",
+    "wine": "Morgon",
+    "year": 2024,
+    "score": 93,
+    "color": "Red",
+    "varietal": "Gamay",
+    "region": "Morgon, Beaujolais, France",
+    "bar": "Foyer-North",
+    "barDetail": "Foyer-North",
+    "description": "Vibrant old-vine Gamay bursting with crushed cherry and granite minerality."
+  },
+  {
+    "id": 7,
+    "vintner": "Occidental",
+    "wine": "Occidental Station Vineyard Pinot Noir",
+    "year": 2023,
+    "score": 100,
+    "color": "Red",
+    "varietal": "Pinot Noir",
+    "region": "West Sonoma Coast, Sonoma, USA",
+    "bar": "Hemmingway",
+    "barDetail": "Hemmingway-West",
+    "description": "Silky, aromatic light-to-medium-bodied Pinot Noir bursting with wild raspberry, cranberry, rose petal, and coastal spice with low tannins."
+  },
+  {
+    "id": 17,
+    "vintner": "Paolo Scavino",
+    "wine": "Barolo Bric dël Fiasc",
+    "year": 2004,
+    "score": 96,
+    "color": "Red",
+    "varietal": "Nebbiolo",
+    "region": "Castiglione Falletto, Piedmont, Italy",
+    "bar": "Foyer-North",
+    "barDetail": "Foyer-North",
+    "description": "Peak-maturity Nebbiolo offering dried rose petals, tar, truffle, and licorice."
+  },
+  {
+    "id": 15,
+    "vintner": "Penfolds",
+    "wine": "RWT Bin 798 Shiraz",
+    "year": 2020,
+    "score": 98,
+    "color": "Red",
+    "varietal": "Shiraz",
+    "region": "Barossa Valley, Australia",
+    "bar": "Foyer-North",
+    "barDetail": "Foyer-North",
+    "description": "Bold, plush, full-bodied red intensity delivering dense blackberry, plum, dark chocolate, and velvety tannins."
+  },
+  {
+    "id": 27,
+    "vintner": "Peter Michael",
+    "wine": "Ma Belle-Fille Chardonnay",
+    "year": 2023,
+    "score": 100,
+    "color": "White",
+    "varietal": "Chardonnay",
+    "region": "Knights Valley, Sonoma, USA",
+    "bar": "Sinclair - Dance",
+    "barDetail": "Sinclair - Dance Floor - East",
+    "description": "Full-bodied, opulent white wine packed with ripe stone fruit, toasted brioche, and lush French oak texture."
+  },
+  {
+    "id": 19,
+    "vintner": "Rombauer",
+    "wine": "Carneros Chardonnay",
+    "year": 2024,
+    "score": 93,
+    "color": "White",
+    "varietal": "Chardonnay",
+    "region": "Los Carneros, Napa/Sonoma, USA",
+    "bar": "Foyer-North",
+    "barDetail": "Foyer-North",
+    "description": "An unapologetically rich, creamy, vanilla-and-butter California Chardonnay crowd-pleaser."
+  },
+  {
+    "id": 2,
+    "vintner": "Spence Vineyards",
+    "wine": "Atelier Cabernet",
+    "year": 2017,
+    "score": 95,
+    "color": "Red",
+    "varietal": "Cabernet Sauvignon",
+    "region": "Howell Mountain, Napa Valley, USA",
+    "bar": "Hemmingway",
+    "barDetail": "Hemmingway-West",
+    "description": "New World mountain density showcased in a rare, single-clone Napa reserve."
+  },
+  {
+    "id": 8,
+    "vintner": "Stewart Cellars",
+    "wine": "NOMAD Beckstoffer Dr. Crane Cabernet",
+    "year": 2019,
+    "score": 96,
+    "color": "Red",
+    "varietal": "Cabernet Sauvignon",
+    "region": "St. Helena, Napa Valley, USA",
+    "bar": "Hemmingway",
+    "barDetail": "Hemmingway-West",
+    "description": "Rich, opulent Cabernet from gravelly western-bench fruit layered with dark chocolate and truffle complexity."
+  },
+  {
+    "id": 23,
+    "vintner": "Valdicava",
+    "wine": "Brunello di Montalcino",
+    "year": 2019,
+    "score": 97,
+    "color": "Red",
+    "varietal": "Sangiovese Grosso",
+    "region": "Montalcino, Tuscany, Italy",
+    "bar": "Sinclair - Dance",
+    "barDetail": "Sinclair - Dance Floor - East",
+    "description": "Savory, food-friendly Old World red structure offering bright cherry, blood orange, leather, and firm, grippy tannins."
+  },
+  {
+    "id": 10,
+    "vintner": "Zind-Humbrecht",
+    "wine": "Clos Saint Urbain Rangen de Thann Riesling",
+    "year": 2023,
+    "score": 99,
+    "color": "White",
+    "varietal": "Riesling",
+    "region": "Rangen Grand Cru, Alsace, France",
+    "bar": "Hemmingway",
+    "barDetail": "Hemmingway-West",
+    "description": "Crisp, bone-dry acidity and volcanic minerality without oak, showcasing electric citrus, smoky flint, and mouthwatering freshness."
+  }
+];
+
+const EXPANDED_DESCRIPTIONS = {
+  4: "Castello di Ama Vigneto La Casuccia on the bottle) is one of Tuscany\u2019s benchmark single-vineyard Chianti Classicos, produced only in top vintages from high-elevation clay and limestone parcels in Gaiole in Chianti.   Opulent yet high-energy, combining succulent blackberry, black cherry, and plum with cigar ash, leather, pipe tobacco, wild oregano, iron, and cedary oak over silky, finely grained tannins. Compared to the plush Napa reds on your list, it brings markedly brighter natural acidity and savory Tuscan earthiness.",
+  28: "The 2024 Chardonnay Adrianna Vineyard White Stones is simply outstanding in every way, as per usual. Such a singular, world-class expression of cold-climate Chardonnay from the Tupungato Vineyard, it would be easy to take it for granted, but don\u2019t. With no new oak and fermented on wild yeast, natural acidity is the star, a buoyant pillow on which the creamy, concise fruit is able to rest. Herbal, earthy complexity shines throughout, with a refined mouthfeel that extends and endures.",
+  9: "Discreet though still easily discernible wood influence surrounds the fresh and elegant aromas of mostly white orchard fruit and plenty of just grated lemon zest character. There is impressive volume and mid-palate density to the sappy and solidly powerful medium weight flavors that terminate in a citrus-tinged finale. This is quite good for its level and definitely worth considering.",
+  6: "Really gorgeous aromatics, so perfumed, acutely aromatic, pristine, clear and precise with tobacco, cocoa, ash and liquorice. Round, heady, a sexy wine, with a lot to say, generous and open, smooth and layered - this deepens straight away vertically. I love the juiciness, there\u2019s clarity to the raspberry, blueberry and blackcurrant fruit, sleek and joyful but the texture is there with a wet stone and liquorice to the tannins that gives such grip and edge of power. Still youthful and quite serious but there\u2019s something so appealing about it with a sexy character and complexity. Bright and sharp but also with sweetness from the ripe vintage and savoury notes of truffle, cocoa, dark chocolate giving contrast. Such enjoyable floral violet scents too that follow the wine from start to finish. Excellently controlled and delivered with supreme appeal.",
+  5: "Ranked No. 3 on its Top 100 list of 2023 - Wine Spectator.",
+  24: "A showstopper of a wine that offers a fragranced nose of purple flowers, blackcurrant, cola and liquorice. Smooth and silky, this has a gorgeous weight and texture, full and filling, a density of chalky, almost chewy tannins but bright, juicy acidity. Excellent construction, delicately layered but builds to an impressive whole that has such allure on the palate. A joyous wine brilliantly delivered.",
+  18: "Deep garnet-purple in color, it features concentrated aromatics of cr\u00e8me de cassis, blackberry, plum preserves, violet, crushed mint, and classic Pauillac graphite and pencil shavings. On the palate, it balances full-bodied richness with brisk acidity and velvety, precise tannins.",
+  22: "Expressive aromatics of warm black cherry, blackberry, cassis, lavender, and violets, followed by dark chocolate, graphite, baking spice, olive, and savory herbs on a full-bodied, seamlessly textured palate. [1, 2]",
+  3: "Opulent aromas and flavors of crushed blackberry, blackcurrant, wild blueberry, and Luxardo cherry layered with exotic baking spices (anise, cardamom), violets, graphite, sandalwood, dark chocolate, and dried tobacco. Robert Parker\u2019s Wine Advocate famously called it \"Napa Valley\u2019s version of Ch\u00e2teau Margaux\" for its combination of plush power and floral delineation.",
+  10: "Gigantic concentration, elegance and finesse. The smokiness floats like a cloud over the deep dark waters of this unique wine. The spiciness is so delicate and fascinating, and although the texture is super silky, the dark minerality gives this an almost supernatural intensity in the finish. From biodynamically grown grapes.",
+  13: "is Duckhorn\u2019s flagship Bordeaux-style blend, sourced from top estate vineyards\u2014including Rector Creek, Monitor Ledge, Patzimaro, Stout, Three Palms, and Cork Tree\u2014from a balanced, standout Napa vintage.  Layers of black plum, black cherry, red currant, and raspberry backed by cedar, cocoa nibs, sweet baking spices, tobacco, and a hint of graphite. Unlike the firmer, mountain-driven Dunn Cabernets, The Discussion is lush, plush, and velvety on the palate.",
+  21: "Intense aromas and flavors of huckleberry, black cherry, dark plum, fig, and chocolate layered with graphite, graham cracker, bay leaf, sage, and Three Palms' hallmark stony minerality. It is noticeably denser and more structured than a typical Merlot, with velvety yet firm tannins.",
+  1: "A 'Cult' Napa Cab.  Regarded as a standout overachiever from a cool, rainy El Ni\u00f1o vintage. To achieve full ripeness in the challenging weather, winemaker Randy Dunn dropped roughly 40% to 50% of the crop, resulting in wines with classic structure and longevity rather than the green, underripe notes common across Napa that year.",
+  12: "From a classic, evenly warm Napa Valley growing season, Dunn Vineyards' 2016 Cabernet Sauvignon combines trademark mountain structure and restraint (under 14% ABV) with slightly more early fruit generosity than typical Dunn vintages. [1, 2, 3]",
+  16: "Ranked #8 on Wine Spectator\u2019s Top 100 Wines of 2009.  One of Italy\u2019s iconic 100% Sangiovese wines, crafted from certified-organic vineyards in Panzano in Chianti\u2019s famous Conca d'Oro (\"Golden Shell\") amphitheater.  Monumental, dense, and deeply savory, layering black cherry, dark plum, and crushed violets with licorice, porcini mushroom, incense, tar, smoke, sandalwood, and dusty mineral earth over firm, polished tannins.",
+  20: "This wine is truly excellent, showing a mineral-edged nose with pure energy and tension. Aromas of struck match, citrus blossoms, crushed stones and salted nuts. The palate is taut, with no hard edges and driving acidity that keeps you salivating for minutes. Closing in on perfection.",
+  26: "Gran Reserva 904 commemorates the 1904 merger that brought founder Daniel Alfredo Ardanza's own winery into La Rioja Alta, and the wine remains one of the house's most celebrated, blending mostly Tempranillo with a smaller share of Graciano matured patiently in American oak. Earthy and complex, it shows wild mushroom, a smoky char, dried fig, and warm clove across a remarkably wide range of aromas, while the palate stays poised and lively, tannins still showing through a finish that holds on well past the first sip's memory. This was the first vintage labelled Selecci\u00f3n Especial, a real Gran Reserva worth buying by the case.",
+  25: "The 2022 Ech\u00e9zeaux Grand Cru has a perfumed, very floral bouquet with wilted rose petals and touches of lavender, complementing the vivacious red fruit. It is an archetypal Ech\u00e9zeaux. The palate is medium-bodied with pliant tannins and a fine bead of acidity. It\u2019s quite peppery towards the finish, so you might misconstrue it as containing some whole bunches. Very satisfying complexity on the finish; this is an excellent Eche.",
+  11: "It offers a very ripe nose of yellow-fleshed stone fruits, particularly peaches, with a hint of apricot. This is a complex wine with generosity and plenty of ripe fruit, good mouthfeel and a glorious finish.",
+  14: "Benchmark flagship Cru Beaujolais from siblings Mathieu and Camille Lapierre, stepping up from their Le Beaujolais cuv\u00e9e with deeper old-vine concentration and granitic structure from Villi\u00e9-Morgon.  Silky yet structured, bursting with Morello cherry, wild strawberry, cranberry, and blood orange layered with violets, licorice, woody herbs, and chalky granite minerality.",
+  7: "From a vineyard fifteen minutes further inland, the 2023 Pinot Noir Occidental Station Vineyard comes from the only site Steve Kistler planted in 1998. Notes of kirschy cherry cordial, fresh lavender, wildflowers, and fresh sage all emerge, and the wine is medium-bodied, floating on the palate with exceptional detail, elegant saltiness, refinement, and a wow factor throughout. It benefited from the long, cool growing season.",
+  15: "Penfolds' flagship single-region Barossa Valley Shiraz\u2014conceived as a plush, French-oak-aged counterpoint to the multi-regional, American-oak-aged Penfolds Grange.   Opulent and full-bodied, packed with blackberry, boysenberry, satsuma plum, and mulberry layered with salted licorice, roasted espresso, dark chocolate, toasted cumin, dried herbs, and velvety, fine-grained tannins.",
+  27: "So delicious and drinkable from the first whiff to the lingering finish. An uber-chardonnay that packs in all the richness of fruit and smooth spiciness of oak fermentation, with vibrant acidity and a silky texture. Well balanced in a cool, ideal vintage.",
+  19: "This wine impresses with its richness, creamy vanilla, and buttery brioche notes on the nose\u2014never over the top\u2014building into a fleshy, layered palate balanced by excellent acidity, with a pH of around 3.4 and 6.2 TA. Candied ginger peel, rich citrus, and tangerine peel lead into baked pineapple notes on a very long, saline-mineral finish\u2014a true crowd-pleaser, perfect with roast chicken and potatoes or roast pork. The fruit for this Chardonnay comes from Napa and Sonoma Carneros. Barrel-fermented and aged for nine months in a mix of American and French oak, one-third of which is new.",
+  17: "Scavino\u2019s historic flagship single-vineyard Barolo\u2014first vinified separately in 1978\u2014from a classic, balanced, five-star Piedmont vintage.  Deep and multidimensional, opening with wild cherry, plum, and dried rose petals before unfolding into tar, black licorice, new leather, espresso, wet forest soil, and baking spices over firm, silky tannins and brisk acidity.",
+  2: "A limited three barrel production.  Delivers a generous, luxurious palate of red and black fruit backed by focused mountain structure and finely integrated tannins.  Notes of cherry, red currant, dark chocolate, vanilla, and cinnamon spice, placing it closer to the plush, polished texture of your Duckhorn bottlings than the old-school austerity of Dunn.",
+  8: "Opulent, velvety, and full-bodied, bursting with blackcurrant cordial, blueberry preserves, fruitcake, and kirsch layered with baking spices, toasted French oak, cast-iron minerality, black truffle, and earthy tree bark. [1, 2]",
+  23: "A powerhouse, single-varietal Sangiovese from the northern Montosoli sector of Montalcino in Tuscany, produced in a classic, five-star vintage.  Darkly alluring and structured, offering black cherry, wild blackberry, and blood orange zest layered with roasted coffee beans, bitter cocoa, tar, salted licorice, dried flowers, and crushed stone minerality over firm, grippy tannins and brisk acidity."
+};
+
+const FLIGHTS = [
+  {
+    "number": 1,
+    "title": "Flight 1: Red vs. White — Palate & Style Discovery",
+    "subtitle": "Rather than simply asking “red or white,” this lineup pairs contrasting textures across both colors—testing whether you gravitate toward high-acid minerality, silky fruit elegance, or rich, full-bodied power.",
+    "pours": [
+      {
+        "order": 1,
+        "name": "2023 Zind-Humbrecht \"Clos Saint Urbain\" Rangen de Thann Riesling",
+        "meta": "White • Alsace, France • 99 pts",
+        "bar": "Hemmingway",
+        "label": "What it tests",
+        "note": "Crisp, bone-dry acidity and volcanic minerality without oak. If you love electric citrus, smoky flint, and mouthwatering freshness, lean toward cool-climate whites."
+      },
+      {
+        "order": 2,
+        "name": "2023 Hyde de Villaine (HdV) \"Hyde Vineyard\" Chardonnay",
+        "meta": "White • Los Carneros, Napa/Sonoma • 99 pts",
+        "bar": "Foyer-North",
+        "label": "What it tests",
+        "note": "Balanced, refined oak and creamy texture. This bridges crispness and richness with lemon curd, white peach, and subtle hazelnut."
+      },
+      {
+        "order": 3,
+        "name": "2023 Peter Michael \"Ma Belle-Fille\" Chardonnay",
+        "meta": "White • Knights Valley, Sonoma • 100 pts",
+        "bar": "Sinclair - Dance",
+        "label": "What it tests",
+        "note": "Full-bodied, opulent white wine power. Packed with ripe stone fruit, toasted brioche, and lush French oak, this shows how weighty and decadent a white wine can feel."
+      },
+      {
+        "order": 4,
+        "name": "2023 Occidental \"Occidental Station Vineyard\" Pinot Noir",
+        "meta": "Red • West Sonoma Coast, USA • 100 pts",
+        "bar": "Hemmingway",
+        "label": "What it tests",
+        "note": "Silky, aromatic, light-to-medium-bodied red wine. Bursting with wild raspberry, cranberry, rose petal, and coastal spice with low tannins—ideal if heavy reds usually feel too drying."
+      },
+      {
+        "order": 5,
+        "name": "2019 Valdicava Brunello di Montalcino",
+        "meta": "Red • Tuscany, Italy • 97 pts",
+        "bar": "Sinclair - Dance",
+        "label": "What it tests",
+        "note": "Savory, food-friendly Old World red structure. Offers bright cherry, blood orange, leather, and firm, grippy tannins that shine alongside rich foods."
+      },
+      {
+        "order": 6,
+        "name": "2020 Penfolds RWT Bin 798 Shiraz",
+        "meta": "Red • Barossa Valley, Australia • 98 pts",
+        "bar": "Foyer-North",
+        "label": "What it tests",
+        "note": "Bold, plush, full-bodied red intensity. Delivers dense blackberry, plum, dark chocolate, and velvety tannins—the ultimate test for whether you love big, rich red."
+      }
+    ],
+    "guide": {
+      "heading": "How to Read Your Results",
+      "items": [
+        {
+          "pair": "Loved 1 & 4",
+          "desc": "You prefer high-acid, aromatic, mineral-driven wines (crisp whites and lighter, silky reds like Pinot Noir or Gamay)."
+        },
+        {
+          "pair": "Loved 2 & 5",
+          "desc": "You gravitate toward balanced, savory, food-driven wines where acidity and subtle oak share the spotlight."
+        },
+        {
+          "pair": "Loved 3 & 6",
+          "desc": "You prefer bold, plush, oak-kissed wines with maximum body, ripe fruit concentration, and velvety texture."
+        }
+      ]
+    }
+  },
+  {
+    "number": 2,
+    "title": "Flight 2: The 100-Point Perfection Flight",
+    "subtitle": "Five 100-point wines—spanning Mendoza, Sonoma, Rioja, and Pauillac—ordered from lightest to richest, along with each bottle's bar location (plus an optional 99-point mountain Cabernet finale).",
+    "pours": [
+      {
+        "order": 1,
+        "name": "2023 Catena Zapata \"White Stones\" Adrianna Vineyard Chardonnay (100)",
+        "meta": "White • Gualtallary, Mendoza • 100 pts",
+        "bar": "Sinclair - Dance",
+        "label": "Why it opens / What it tests",
+        "note": "Start with high-altitude (5,000 ft) Mendoza limestone precision, bright citrus, and flinty minerality to wake up the palate without heavy oak."
+      },
+      {
+        "order": 2,
+        "name": "2023 Peter Michael \"Ma Belle-Fille\" Chardonnay (100)",
+        "meta": "White • Knights Valley, Sonoma • 100 pts",
+        "bar": "Sinclair - Dance",
+        "label": "Why it follows / What it tests",
+        "note": "Step up in weight and opulence with lush Knights Valley stone fruit, toasted brioche, and rich French oak texture."
+      },
+      {
+        "order": 3,
+        "name": "2023 Occidental \"Occidental Station Vineyard\" Pinot Noir (100)",
+        "meta": "Red • West Sonoma Coast, USA • 100 pts",
+        "bar": "Hemmingway",
+        "label": "Why it bridges to red / What it tests",
+        "note": "Transition effortlessly into reds with fragrant, silky West Sonoma Coast Pinot Noir bursting with wild raspberry, cranberry, and coastal spice."
+      },
+      {
+        "order": 4,
+        "name": "2016 La Rioja Alta \"Gran Reserva 904\" (100)",
+        "meta": "Red • Rioja Alta, Spain • 100 pts",
+        "bar": "Sinclair - Dance",
+        "label": "Why it builds complexity / What it tests",
+        "note": "Move into mature, savory Spanish Tempranillo layered with dried cherry, sweet leather, tobacco, and warm baking spices."
+      },
+      {
+        "order": 5,
+        "name": "2016 Château Pontet-Canet (100)",
+        "meta": "Red • Pauillac, Bordeaux • 100 pts",
+        "bar": "Foyer-North",
+        "label": "Why it finishes / What it tests",
+        "note": "Conclude with a benchmark, biodynamic Pauillac powerhouse packed with cassis, graphite, violets, and monumental structure."
+      },
+      {
+        "order": 6,
+        "name": "(Optional) 'Suffer with a 99' 2016 Dunn Vineyards Howell Mountain Cabernet (99)",
+        "meta": "Red • Howell Mountain, Napa Valley • 99 pts",
+        "bar": "Foyer-North",
+        "label": "Optional Finale / What it tests",
+        "note": "Finish with high-elevation Napa Cabernet grip, mountain tannin structure, and intense dark fruit concentration."
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "title": "Flight 3: Global Chardonnay & Terroir Showdown (All-White Flight)",
+    "subtitle": "An exploration of how climate, soil, and winemaking transform Chardonnay across four world-class regions.",
+    "pours": [
+      {
+        "order": 1,
+        "name": "2022 Louis Jadot Chablis Grand Cru \"Les Clos\"",
+        "meta": "White • Chablis, Burgundy • 98 pts",
+        "bar": "Hemmingway",
+        "label": "What it tests",
+        "note": "Start with pure, razor-sharp Kimmeridgian limestone minerality, oyster shell, and brisk acidity."
+      },
+      {
+        "order": 2,
+        "name": "2023 Château Fuissé \"Tête de Cuvée\"",
+        "meta": "White • Pouilly-Fuissé, Burgundy • 91 pts",
+        "bar": "Hemmingway",
+        "label": "What it tests",
+        "note": "Move south in Burgundy for riper orchard fruit, white peach, and subtle lees richness balanced by limestone tension."
+      },
+      {
+        "order": 3,
+        "name": "2023 Catena Zapata \"White Stones\" Adrianna Vineyard",
+        "meta": "White • Gualtallary, Mendoza • 100 pts",
+        "bar": "Sinclair - Dance",
+        "label": "What it tests",
+        "note": "High-altitude (5,000 ft) chalky soils deliver electric citrus, white flowers, and flinty precision with New World intensity."
+      },
+      {
+        "order": 4,
+        "name": "2023 Hyde de Villaine (HdV) \"Hyde Vineyard\"",
+        "meta": "White • Los Carneros, Napa/Sonoma • 99 pts",
+        "bar": "Foyer-North",
+        "label": "What it tests",
+        "note": "Co-founded by Aubert de Villaine of DRC, bridging Burgundian restraint with lush Carneros lemon curd and hazelnut."
+      },
+      {
+        "order": 5,
+        "name": "2023 Peter Michael \"Ma Belle-Fille\"",
+        "meta": "White • Knights Valley, Sonoma • 100 pts",
+        "bar": "Sinclair - Dance",
+        "label": "What it tests",
+        "note": "Step up in weight and opulence with dense stone fruit, toasted brioche, and layered French oak."
+      },
+      {
+        "order": 6,
+        "name": "2024 Rombauer Carneros Chardonnay",
+        "meta": "White • Los Carneros, Napa/Sonoma • 93 pts",
+        "bar": "Foyer-North",
+        "label": "What it tests",
+        "note": "Close with an unapologetically rich, creamy, vanilla-and-butter crowd-pleaser for immediate stylistic contrast."
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "title": "Flight 4: Napa Valley Icons — Valley Floor vs. Mountain Power",
+    "subtitle": "A deep dive into how Napa's diverse microclimates shape Cabernet Sauvignon and Bordeaux blends.",
+    "pours": [
+      {
+        "order": 1,
+        "name": "2018 Duckhorn Three Palms Vineyard Merlot",
+        "meta": "Red • Calistoga AVA • 94 pts",
+        "bar": "Sinclair - Dance",
+        "label": "What it tests",
+        "note": "Open with a plush, savory Merlot-dominant benchmark from warm, rocky Calistoga soils."
+      },
+      {
+        "order": 2,
+        "name": "2019 Duckhorn \"The Discussion\"",
+        "meta": "Red • Napa Valley AVA • 96 pts",
+        "bar": "Foyer-North",
+        "label": "What it tests",
+        "note": "Transition to a multi-estate Cabernet-Merlot blend showcasing seamless, velvety valley-floor polish."
+      },
+      {
+        "order": 3,
+        "name": "2017 Cliff Lede \"Dancing Heart\"",
+        "meta": "Red • Stags Leap District AVA • 96 pts",
+        "bar": "Sinclair - Dance",
+        "label": "What it tests",
+        "note": "Explore Stags Leap's signature “iron fist in a velvet glove” balance of floral aromatics and dark cassis."
+      },
+      {
+        "order": 4,
+        "name": "2012 Cliff Lede \"Poetry\"",
+        "meta": "Red • Stags Leap District AVA • 98 pts",
+        "bar": "Hemmingway",
+        "label": "What it tests",
+        "note": "Compare a mature, 14-year-old steep-hillside Stags Leap flagship in its prime drinking sweet spot."
+      },
+      {
+        "order": 5,
+        "name": "2019 Stewart Cellars \"NOMAD\" Beckstoffer Dr. Crane",
+        "meta": "Red • St. Helena AVA • 96 pts",
+        "bar": "Hemmingway",
+        "label": "What it tests",
+        "note": "Turn up the richness with gravelly western-bench fruit, dark chocolate, and truffle complexity."
+      },
+      {
+        "order": 6,
+        "name": "2016 Dunn Vineyards Howell Mountain Cabernet",
+        "meta": "Red • Howell Mountain AVA • 99 pts",
+        "bar": "Foyer-North",
+        "label": "What it tests",
+        "note": "Finish with high-elevation mountain grip, restraint, and massive aging structure."
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "title": "Flight 5: Left Bank Bordeaux vs. Napa Mountain — Old World vs. New World",
+    "subtitle": "A classic blind-tasting battle pitting Pauillac and Margaux against Napa's toughest mountain and hillside Cabernets.",
+    "pours": [
+      {
+        "order": 1,
+        "name": "2021 Château Palmer",
+        "meta": "Red • Margaux AOC (3rd Growth) • 97 pts",
+        "bar": "Sinclair - Dance",
+        "label": "What it tests",
+        "note": "Start with Merlot-driven Margaux perfume, violet aromatics, and silky finesse."
+      },
+      {
+        "order": 2,
+        "name": "2020 Château Lynch-Bages",
+        "meta": "Red • Pauillac AOC (5th Growth) • 99 pts",
+        "bar": "Hemmingway",
+        "label": "What it tests",
+        "note": "Move to classic Pauillac graphite, cedar, and cassis from a benchmark modern vintage."
+      },
+      {
+        "order": 3,
+        "name": "2016 Château Pontet-Canet",
+        "meta": "Red • Pauillac AOC (5th Growth) • 100 pts",
+        "bar": "Foyer-North",
+        "label": "What it tests",
+        "note": "Compare a biodynamic Pauillac powerhouse packed with pure dark fruit and energy."
+      },
+      {
+        "order": 4,
+        "name": "2015 Château Latour \"Le Grand Vin\"",
+        "meta": "Red • Pauillac AOC (1st Growth) • 98 pts",
+        "bar": "Hemmingway",
+        "label": "What it tests",
+        "note": "The pinnacle of Left Bank precision, architectural tannin, and savory mineral depth."
+      },
+      {
+        "order": 5,
+        "name": "2017 Spence Vineyards \"Atelier\"",
+        "meta": "Red • Howell Mountain AVA • 95 pts",
+        "bar": "Hemmingway",
+        "label": "What it tests",
+        "note": "Pivot to New World mountain density with a rare, single-clone Napa reserve."
+      },
+      {
+        "order": 6,
+        "name": "1998 Dunn Vineyards Howell Mountain Cabernet",
+        "meta": "Red • Howell Mountain AVA • 95 pts",
+        "bar": "Hemmingway",
+        "label": "What it tests",
+        "note": "Conclude with a 28-year-old Napa legend that drinks remarkably like aged Left Bank Bordeaux."
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "title": "Flight 6: Old World Elegance — Burgundy, Piedmont, Tuscany & Rioja",
+    "subtitle": "A journey through Europe's greatest indigenous red grapes, progressing from silky Pinot Noir and Nebbiolo to structured Sangiovese and Tempranillo.",
+    "pours": [
+      {
+        "order": 1,
+        "name": "2024 M. & C. Lapierre Morgon",
+        "meta": "Red • Beaujolais, France • 93 pts",
+        "bar": "Foyer-North",
+        "label": "What it tests",
+        "note": "Open with vibrant, slightly chilled old-vine Gamay bursting with crushed cherry and granite minerality."
+      },
+      {
+        "order": 2,
+        "name": "2022 Louis Jadot Échézeaux Grand Cru",
+        "meta": "Red • Côte de Nuits, Burgundy • 96 pts",
+        "bar": "Sinclair - Dance",
+        "label": "What it tests",
+        "note": "Step into Grand Cru Pinot Noir elegance with red berries, forest floor, and silky spice."
+      },
+      {
+        "order": 3,
+        "name": "2004 Paolo Scavino Barolo \"Bric dël Fiasc\"",
+        "meta": "Red • Castiglione Falletto, Piedmont • 96 pts",
+        "bar": "Foyer-North",
+        "label": "What it tests",
+        "note": "Enter peak-maturity Nebbiolo offering dried rose petals, tar, truffle, and licorice."
+      },
+      {
+        "order": 4,
+        "name": "2018 Castello di Ama \"Vigneto La Casuccia\"",
+        "meta": "Red • Chianti Classico Gran Selezione, Tuscany • 97 pts",
+        "bar": "Hemmingway",
+        "label": "What it tests",
+        "note": "Transition to high-elevation Sangiovese blended with Merlot for bright acidity and savory tobacco."
+      },
+      {
+        "order": 5,
+        "name": "2016 La Rioja Alta \"Gran Reserva 904\"",
+        "meta": "Red • Rioja Alta, Spain • 100 pts",
+        "bar": "Sinclair - Dance",
+        "label": "What it tests",
+        "note": "Experience traditional American-oak-aged Tempranillo layered with leather, dill, dried fig, and sweet spice."
+      },
+      {
+        "order": 6,
+        "name": "2006 Fontodi \"Flaccianello della Pieve\"",
+        "meta": "Red • Colli della Toscana Centrale IGT, Tuscany • 99 pts",
+        "bar": "Foyer-North",
+        "label": "What it tests",
+        "note": "Finish with a monumental, 20-year-old 100% Sangiovese Super Tuscan in its prime sweet spot."
+      }
+    ]
+  }
+];
+
+const BAR_ORDER = ["Hemmingway", "Foyer-North", "Sinclair - Dance"];
+
+function escapeHtml(str) {
+  return String(str)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+let activeFilter = "all";
+let searchQuery = "";
+let descSearchQuery = "";
+let expandedDescSearchQuery = "";
+
+function renderAllWines() {
+  const container = document.getElementById("allWinesList");
+  const q = searchQuery.trim().toLowerCase();
+
+  const filtered = WINES.filter(w => {
+    if (activeFilter === "Red" && w.color !== "Red") return false;
+    if (activeFilter === "White" && w.color !== "White") return false;
+    if (activeFilter === "100" && w.score !== 100) return false;
+    if (BAR_ORDER.includes(activeFilter) && w.bar !== activeFilter) return false;
+    if (q) {
+      const hay = `${w.vintner} ${w.wine} ${w.year} ${w.varietal} ${w.region} ${w.bar} ${w.barDetail} ${w.score}`.toLowerCase();
+      return hay.includes(q);
+    }
+    return true;
+  });
+
+  document.getElementById("resultCount").textContent = `Showing ${filtered.length} bottle${filtered.length === 1 ? "" : "s"}`;
+
+  if (filtered.length === 0) {
+    container.innerHTML = `<div class="wine-card" style="text-align:center;color:var(--text-muted);">No wines match your current search or filter.</div>`;
+    return;
+  }
+
+  container.innerHTML = filtered.map(w => `
+    <article class="wine-card">
+      <div class="card-top">
+        <div>
+          <div class="vintner-name">${escapeHtml(w.vintner)}</div>
+          <h3 class="wine-title">${w.year} ${escapeHtml(w.wine)}</h3>
+        </div>
+        <div class="score-pill ${w.score === 100 ? "perfect" : ""}">${w.score} pt</div>
+      </div>
+      <div class="card-meta">${escapeHtml(w.varietal)} • ${escapeHtml(w.region)}</div>
+      <div class="badge-row">
+        <span class="badge ${w.color === "Red" ? "badge-red" : "badge-white"}">${w.color}</span>
+        <span class="badge badge-bar">Bar: ${escapeHtml(w.bar)}</span>
+      </div>
+    </article>
+  `).join("");
+}
+
+function renderByBar() {
+  const container = document.getElementById("byBarContainer");
+  container.innerHTML = BAR_ORDER.map(barName => {
+    const barWines = WINES.filter(w => w.bar === barName);
+    const reds = barWines.filter(w => w.color === "Red");
+    const whites = barWines.filter(w => w.color === "White");
+
+    const renderGroup = (list) => list.map(w => `
+      <div class="bar-wine-item">
+        <div>
+          <div class="bar-wine-name">${w.year} ${escapeHtml(w.vintner)} — ${escapeHtml(w.wine)}</div>
+          <div class="bar-wine-sub">${escapeHtml(w.varietal)} • ${escapeHtml(w.region)}</div>
+        </div>
+        <div class="score-pill ${w.score === 100 ? "perfect" : ""}">${w.score}</div>
+      </div>
+    `).join("");
+
+    return `
+      <section class="bar-section">
+        <div class="bar-header">
+          <h2 class="bar-title">${escapeHtml(barName)} Bar</h2>
+          <span class="bar-count">${barWines.length} Bottles (${reds.length} Red, ${whites.length} White)</span>
+        </div>
+        <div class="color-subhead red">Red Wines (${reds.length})</div>
+        ${renderGroup(reds)}
+        <div class="color-subhead white">White Wines (${whites.length})</div>
+        ${renderGroup(whites)}
+      </section>
+    `;
+  }).join("");
+}
+
+function renderFlights() {
+  const container = document.getElementById("flightsContainer");
+  container.innerHTML = FLIGHTS.map(f => `
+    <article class="flight-card">
+      <h2 class="flight-title">${escapeHtml(f.title)}</h2>
+      <p class="flight-sub">${escapeHtml(f.subtitle)}</p>
+      ${f.pours.map(p => `
+        <div class="pour-card">
+          <div class="pour-header">
+            <div class="pour-num">${p.order}</div>
+            <div>
+              <div class="pour-wine">${escapeHtml(p.name)}</div>
+              <div class="pour-meta">${escapeHtml(p.meta)} • Bar: <strong>${escapeHtml(p.bar)}</strong></div>
+            </div>
+          </div>
+          <div class="what-it-tests">
+            <strong>${escapeHtml(p.label)}:</strong> ${escapeHtml(p.note)}
+          </div>
+        </div>
+      `).join("")}
+      ${f.guide ? `
+        <div class="results-guide">
+          <h4>${escapeHtml(f.guide.heading)}</h4>
+          <ul>
+            ${f.guide.items.map(item => `<li><strong>${escapeHtml(item.pair)}:</strong> ${escapeHtml(item.desc)}</li>`).join("")}
+          </ul>
+        </div>
+      ` : ""}
+    </article>
+  `).join("");
+}
+
+function renderDescriptions() {
+  const container = document.getElementById("descriptionsContainer");
+  const q = descSearchQuery.trim().toLowerCase();
+
+  const filtered = WINES.filter(w => {
+    if (!q) return true;
+    const hay = `${w.vintner} ${w.wine} ${w.year} ${w.varietal} ${w.region} ${w.bar} ${w.description}`.toLowerCase();
+    return hay.includes(q);
+  });
+
+  document.getElementById("descCount").textContent = `Showing ${filtered.length} description${filtered.length === 1 ? "" : "s"}`;
+
+  if (filtered.length === 0) {
+    container.innerHTML = `<div class="wine-card" style="text-align:center;color:var(--text-muted);">No wine descriptions match your search.</div>`;
+    return;
+  }
+
+  container.innerHTML = filtered.map(w => `
+    <article class="wine-card">
+      <div class="card-top">
+        <div>
+          <div class="vintner-name">${escapeHtml(w.vintner)}</div>
+          <h3 class="wine-title">${w.year} ${escapeHtml(w.wine)}</h3>
+        </div>
+        <div class="score-pill ${w.score === 100 ? "perfect" : ""}">${w.score} pt</div>
+      </div>
+      <div class="card-meta">${escapeHtml(w.varietal)} • ${escapeHtml(w.region)}</div>
+      <div class="wine-desc-text">${escapeHtml(w.description)}</div>
+      <div class="badge-row">
+        <span class="badge ${w.color === "Red" ? "badge-red" : "badge-white"}">${w.color}</span>
+        <span class="badge badge-bar">Bar: ${escapeHtml(w.bar)}</span>
+      </div>
+    </article>
+  `).join("");
+}
+
+function renderExpandedDescriptions() {
+  const container = document.getElementById("expandedDescriptionsContainer");
+  const q = expandedDescSearchQuery.trim().toLowerCase();
+
+  const filtered = WINES.filter(w => {
+    if (!q) return true;
+    const hay = `${w.vintner} ${w.wine} ${w.year} ${w.varietal} ${w.region} ${w.bar} ${EXPANDED_DESCRIPTIONS[w.id]}`.toLowerCase();
+    return hay.includes(q);
+  });
+
+  document.getElementById("expandedDescCount").textContent =
+    `Showing ${filtered.length} profile${filtered.length === 1 ? "" : "s"}`;
+
+  if (filtered.length === 0) {
+    container.innerHTML = `<div class="wine-card" style="text-align:center;color:var(--text-muted);">No expanded profiles match your search.</div>`;
+    return;
+  }
+
+  container.innerHTML = filtered.map(w => `
+    <article class="wine-card">
+      <div class="card-top">
+        <div>
+          <div class="vintner-name">${escapeHtml(w.vintner)}</div>
+          <h3 class="wine-title">${w.year} ${escapeHtml(w.wine)}</h3>
+        </div>
+        <div class="score-pill ${w.score === 100 ? "perfect" : ""}">${w.score} pt</div>
+      </div>
+      <div class="card-meta">
+        ${escapeHtml(w.varietal)} • ${escapeHtml(w.region)} • ${escapeHtml(w.bar)} Bar
+      </div>
+      <div class="wine-desc-text">
+        <strong>Tasting Profile:</strong> ${escapeHtml(EXPANDED_DESCRIPTIONS[w.id])}
+      </div>
+      <div class="badge-row">
+        <span class="badge ${w.color === "Red" ? "badge-red" : "badge-white"}">${w.color}</span>
+        ${w.score === 100 ? '<span class="badge badge-white">100-Point Icon</span>' : ""}
+        ${w.tags ? w.tags.map(tag => `<span class="badge badge-bar">${escapeHtml(tag)}</span>`).join("") : ""}
+      </div>
+    </article>
+  `).join("");
+}
+
+document.querySelectorAll(".tab-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+    document.querySelectorAll(".view-section").forEach(s => s.classList.remove("active"));
+    btn.classList.add("active");
+    document.getElementById(btn.dataset.tab).classList.add("active");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+});
+
+document.querySelectorAll("#filterChips .chip").forEach(chip => {
+  chip.addEventListener("click", () => {
+    document.querySelectorAll("#filterChips .chip").forEach(c => c.classList.remove("active"));
+    chip.classList.add("active");
+    activeFilter = chip.dataset.filter;
+    renderAllWines();
+  });
+});
+
+document.getElementById("searchInput").addEventListener("input", (e) => {
+  searchQuery = e.target.value;
+  renderAllWines();
+});
+
+document.getElementById("descSearchInput").addEventListener("input", (e) => {
+  descSearchQuery = e.target.value;
+  renderDescriptions();
+});
+
+document.getElementById("expandedDescSearchInput").addEventListener("input", (e) => {
+  expandedDescSearchQuery = e.target.value;
+  renderExpandedDescriptions();
+});
+
+renderAllWines();
+renderByBar();
+renderFlights();
+renderDescriptions();
+renderExpandedDescriptions();
+</script>
+</body>
+</html>
